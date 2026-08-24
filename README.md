@@ -1,3 +1,5 @@
+
+
 # MCP 图像搜索与图标生成服务
 
 基于多个图片API的搜索服务和图标生成功能，专门设计用于与 Cursor MCP 服务集成。支持图片搜索、下载和AI生成图标。
@@ -33,7 +35,7 @@
 
 ### 1. Python 环境
 
-* Python 3.10+
+* Python 3.12+
 * 下载地址： https://www.python.org/downloads/
 * 推荐使用 pyenv 管理 Python 版本：
 
@@ -427,4 +429,4 @@ python3.11 -m pip install fastmcp mcp uvicorn starlette
 
 ## 许可
 
-[MIT License](LICENSE) 
+[MIT License](LICENSE)
